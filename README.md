@@ -32,7 +32,7 @@ Today, I channel that same determination into **technology**—competing in nati
 ```typescript
 const tanvir = {
   location: "Satara, Maharashtra 🇮🇳",
-  education: "3rd Year CSE @ Dnyanshree Institute",
+  education: "Final Year CSE @ Dnyanshree Institute",
   role: "Student Coordinator - AI & DS Club",
   currentFocus: ["AI Integration", "IoT Systems", "Full-Stack Development"],
   hackathons: ["RIT-Hackathon", "Devpost Events", "3+ National Competitions"],
