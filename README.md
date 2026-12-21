@@ -21,9 +21,7 @@
 
 > *"Discipline, leadership, and an unshakable spirit—forged in defence training, now driving tech innovation."*
 
-For two years, I walked the path of becoming an **Army Officer** at a Defence Services Academy, preparing for NDA and Navy SSR exams. Though my journey didn't end with those stars, it gifted me something invaluable: **discipline**, **teamwork**, and **patriotic purpose**.
 
-Today, I channel that same determination into **technology**—competing in national hackathons, building AI-powered solutions, and leading as **Student Coordinator of the AI & Data Science Club**. My mission? To become a **Defence Engineer**, using innovation to strengthen our nation's future.
 
 ---
 
@@ -160,6 +158,15 @@ AI-driven project leveraging cutting-edge technologies for intelligent automatio
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Tanvir-7793&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=6366F1&line=8B5CF6&point=FFFFFF" alt="Contribution Graph" />
 </div>
 
+---
+## 🧩 LeetCode
+ 
+<div align="center">
+ 
+[![LeetCode Stats](https://leetcard.jacoblin.cool/tanvir-7793?theme=dark&font=Inter&ext=heatmap)](https://leetcode.com/u/tanvir-7793/)
+ 
+</div>
+ 
 ---
 
 ## 🏆 Leadership & Impact
